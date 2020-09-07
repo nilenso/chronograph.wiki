@@ -1,0 +1,6 @@
+- [Gnome shell extensions](https://wiki.gnome.org/Projects/GnomeShell/Extensions) are custom apps that can run as a part of the Gnome Shell. 
+- Gnome shell extensions are written with [gjs](https://gitlab.gnome.org/GNOME/gjs/blob/master/doc/Home.md) (gnome js)
+- The extension is run in the same process as the shell.
+- You can interoperate with C libraries using [GObjectIntrospection](https://wiki.gnome.org/action/show/Projects/GObjectIntrospection)
+- Beginners tutorial: https://wiki.gnome.org/Projects/GnomeShell/Extensions/Writing
+- It is not a good idea to write the entire app as a gnome shell extension, one option is to have option is to have a background tt process which communicates with the gnome extension in some manner.
